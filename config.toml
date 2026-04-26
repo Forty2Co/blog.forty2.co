@@ -1,0 +1,87 @@
+baseURL = "https://blog.forty2.co/"
+locale = "en-US"
+title = "froty2.co blog"
+theme = "PaperMod"
+paginate = 10
+
+[params.label]
+text = "forty2.co Blog"
+icon = "/logo.svg"
+iconHeight = 35
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[minify]
+disableXML = true
+minifyOutput = true
+
+[params]
+env = "production"
+defaultTheme = "auto"
+disableThemeToggle = false
+ShowReadingTime = true
+ShowShareButtons = false
+ShowPostNavLinks = true
+ShowBreadCrumbs = false
+ShowCodeCopyButtons = true
+ShowWordCount = false
+ShowRssButtonInSectionTermList = true
+UseHugoToc = true
+disableSpecial1stPost = false
+disableScrollToTop = false
+comments = false
+hidemeta = false
+hideSummary = false
+showtoc = false
+tocopen = false
+
+[params.homeInfoParams]
+Title = "Blog"
+Content = "Thoughts on building, shipping, and the indie hacker journey."
+
+[params.profileMode]
+enabled = false
+
+[[params.socialIcons]]
+name = "github"
+url = "https://github.com/forty2co"
+
+[params.cover]
+hidden = true
+hiddenInList = true
+hiddenInSingle = true
+
+[params.fuseOpts]
+isCaseSensitive = false
+shouldSort = true
+location = 0
+distance = 1000
+threshold = 0.4
+minMatchCharLength = 0
+keys = ["title", "permalink", "summary", "content"]
+
+[[menu.main]]
+name = "Home"
+url = "https://forty2.co"
+weight = 1
+
+[[menu.main]]
+name = "Posts"
+url = "/posts/"
+weight = 2
+
+[[menu.main]]
+name = "Archive"
+url = "/archives/"
+weight = 3
+
+[[menu.main]]
+name = "Search"
+url = "/search/"
+weight = 4
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]
