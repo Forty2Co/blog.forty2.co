@@ -2,7 +2,8 @@ baseURL = "https://blog.forty2.co/"
 locale = "en-US"
 title = "froty2.co blog"
 theme = "PaperMod"
-paginate = 10
+[pagination]
+pagerSize = 10
 
 [params.label]
 text = "forty2.co Blog"
