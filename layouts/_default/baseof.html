@@ -4,7 +4,7 @@
 
 <!DOCTYPE html>
 {{- $theme := site.Params.defaultTheme | default "auto" }}
-{{- $dir := .Language.LanguageDirection | default "auto" }}
+{{- $dir := .Language.Direction | default "auto" }}
 {{- if eq $theme "dark" }}
 <html lang="{{ site.Language }}" dir="{{ $dir }}" data-theme="dark">
 {{- else if eq $theme "light" }}
