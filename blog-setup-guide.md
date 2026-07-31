@@ -104,7 +104,7 @@ buildExpired = false
 
   [params.homeInfoParams]
     Title = "forty2.co Blog"
-    Content = "Thoughts on building, shipping, and the indie hacker journey."
+    Content = "Thoughts on building, shipping, an indie hacker's journey."
 
   [params.profileMode]
     enabled = false
@@ -291,19 +291,19 @@ blog.forty2.co
 .PHONY: install dev build clean deploy
 
 install:
-	@echo "Hugo uses git submodules for themes. Run: git submodule update --init --recursive"
+ @echo "Hugo uses git submodules for themes. Run: git submodule update --init --recursive"
 
 dev:
-	hugo server -D
+ hugo server -D
 
 build:
-	hugo --minify
+ hugo --minify
 
 clean:
-	rm -rf public resources
+ rm -rf public resources
 
 deploy: build
-	@echo "Deploy handled by GitHub Actions"
+ @echo "Deploy handled by GitHub Actions"
 ```
 
 ### 9. Create GitHub Actions workflow (.github/workflows/deploy.yml)

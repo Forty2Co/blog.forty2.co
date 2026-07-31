@@ -1,80 +1,78 @@
-{{ $disableImageOptimization := .Site.Params.disableImageOptimization | default false }}
-{{ $disableHeroImageFilter := .Site.Params.homepage.disableHeroImageFilter | default false }}
+{{ $disableImageOptimization := .Site.Params.disableImageOptimization | default
+false }} {{ $disableHeroImageFilter :=
+.Site.Params.homepage.disableHeroImageFilter | default false }}
 <article class="max-w-full prose dark:prose-invert">
   <div class="relative">
     <div class="absolute inset-x-0 bottom-0 h-1/2"></div>
     <div class="mx-auto max-w-7xl p-0">
       <div class="relative shadow-xl sm:overflow-hidden rounded-2xl">
         <div class="absolute inset-0">
-          {{ $useDefault := true }}
-          {{ $homepageImage := "" }}
-          {{ with .Site.Params.defaultBackgroundImage }}
-            {{ if or (strings.HasPrefix . "http:") (strings.HasPrefix . "https:") }}
-              {{ $homepageImage = resources.GetRemote . }}
-            {{ else }}
-              {{ $homepageImage = resources.Get . }}
-            {{ end }}
-          {{ end }}
-          {{ with .Site.Params.homepage.homepageImage }}
-            {{ if or (strings.HasPrefix . "http:") (strings.HasPrefix . "https:") }}
-              {{ $homepageImage = resources.GetRemote . }}
-              {{ $useDefault = false }}
-            {{ else }}
-              {{ $homepageImage = resources.Get . }}
-              {{ $useDefault = false }}
-            {{ end }}
-          {{ end }}
-          {{ if $homepageImage }}
-            {{ $style := "" }}
-            {{ $defaultPosition := cond $useDefault site.Params.imagePosition false }}
-            {{ with $.Params.imagePosition | default $defaultPosition }}
-              {{ $style = printf "object-position: %s;" . }}
-            {{ end }}
-            <img
-              class="h-full w-full object-cover nozoom mt-0 mr-0 mb-0 ml-0"
-              src="{{ $homepageImage.RelPermalink }}"
-              {{ if $style }}style="{{ $style | safeCSS }}"{{ end }}>
-            {{ if not $disableHeroImageFilter }}
-              <div
-                class="absolute inset-0 bg-gradient-to-r from-primary-500 to-secondary-600 dark:from-primary-600 dark:to-secondary-800 mix-blend-multiply"></div>
-            {{ else }}
-              <div
-                class="absolute inset-0 from-primary-500 to-secondary-600 dark:from-primary-600 dark:to-secondary-800 mix-blend-multiply"></div>
-            {{ end }}
-          {{ end }}
+          {{ $useDefault := true }} {{ $homepageImage := "" }} {{ with
+          .Site.Params.defaultBackgroundImage }} {{ if or (strings.HasPrefix .
+          "http:") (strings.HasPrefix . "https:") }} {{ $homepageImage =
+          resources.GetRemote . }} {{ else }} {{ $homepageImage = resources.Get
+          . }} {{ end }} {{ end }} {{ with .Site.Params.homepage.homepageImage
+          }} {{ if or (strings.HasPrefix . "http:") (strings.HasPrefix .
+          "https:") }} {{ $homepageImage = resources.GetRemote . }} {{
+          $useDefault = false }} {{ else }} {{ $homepageImage = resources.Get .
+          }} {{ $useDefault = false }} {{ end }} {{ end }} {{ if $homepageImage
+          }} {{ $style := "" }} {{ $defaultPosition := cond $useDefault
+          site.Params.imagePosition false }} {{ with $.Params.imagePosition |
+          default $defaultPosition }} {{ $style = printf "object-position: %s;"
+          . }} {{ end }}
+          <img
+            class="h-full w-full object-cover nozoom mt-0 mr-0 mb-0 ml-0"
+            src="{{ $homepageImage.RelPermalink }}"
+            {{
+            if
+            $style
+            }}style="{{ $style | safeCSS }}"
+            {{
+            end
+            }}
+          />
+          {{ if not $disableHeroImageFilter }}
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-primary-500 to-secondary-600 dark:from-primary-600 dark:to-secondary-800 mix-blend-multiply"
+          ></div>
+          {{ else }}
+          <div
+            class="absolute inset-0 from-primary-500 to-secondary-600 dark:from-primary-600 dark:to-secondary-800 mix-blend-multiply"
+          ></div>
+          {{ end }} {{ end }}
         </div>
         <div
-          class="relative px-4 py-16 sm:px-6 sm:py-24 lg:py-32 lg:px-8 flex flex-col items-center justify-center text-center">
-          {{/* forty2.co: company branding — hero shows entity name, not author */}}
-          {{ if not $disableHeroImageFilter }}
-            <h1 class="hero-title mb-2 text-4xl font-extrabold text-neutral-200">
-              forty2.co
-            </h1>
-            {{ with .Site.Params.Author.headline }}
-              <h2 class="mt-0 mb-10 text-xl text-neutral-300">
-                {{ . | markdownify }}
-              </h2>
-            {{ end }}
+          class="relative px-4 py-16 sm:px-6 sm:py-24 lg:py-32 lg:px-8 flex flex-col items-center justify-center text-center"
+        >
+          {{/* forty2.co: company branding — hero shows entity name, not author
+          */}} {{ if not $disableHeroImageFilter }}
+          <h1 class="hero-title mb-2 text-4xl font-extrabold text-neutral-200">
+            forty2.co
+          </h1>
+          {{ with .Site.Params.Author.headline }}
+          <h2 class="mt-0 mb-10 text-xl text-neutral-300">
+            {{ . | markdownify }}
+          </h2>
+          {{ end }} {{ else }}
+          <h1
+            class="hero-title mb-2 text-4xl font-extrabold text-neutral-800 dark:text-neutral-200"
+          >
+            forty2.co
+          </h1>
+          {{ with .Site.Params.Author.headline }}
+          <h2 class="mt-0 mb-10 text-xl text-neutral-800 dark:text-neutral-300">
+            {{ . | markdownify }}
+          </h2>
+          {{ end }} {{ end }} {{ if not $disableHeroImageFilter }}
+          <section class="prose prose-invert w-full">{{ .Content }}</section>
           {{ else }}
-            <h1 class="hero-title mb-2 text-4xl font-extrabold text-neutral-800 dark:text-neutral-200">
-              forty2.co
-            </h1>
-            {{ with .Site.Params.Author.headline }}
-              <h2 class="mt-0 mb-10 text-xl text-neutral-800 dark:text-neutral-300">
-                {{ . | markdownify }}
-              </h2>
-            {{ end }}
-          {{ end }}
-          {{ if not $disableHeroImageFilter }}
-            <section class="prose prose-invert w-full">{{ .Content }}</section>
-          {{ else }}
-            <section class="prose dark:prose-invert w-full">{{ .Content }}</section>
+          <section class="prose dark:prose-invert w-full">
+            {{ .Content }}
+          </section>
           {{ end }}
         </div>
       </div>
     </div>
   </div>
 </article>
-<section>
-  {{ partial "recent-articles/main.html" . }}
-</section>
+<section>{{ partial "recent-articles/main.html" . }}</section>
