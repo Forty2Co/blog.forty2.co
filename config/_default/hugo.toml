@@ -1,0 +1,18 @@
+# -- Hugo Configuration --
+baseURL = "https://blog.forty2.co/"
+theme = "blowfish"
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[pagination]
+pagerSize = 10
+
+[minify]
+disableXML = true
+minifyOutput = true
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]

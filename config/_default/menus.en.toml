@@ -1,0 +1,21 @@
+# -- Main Menu --
+[[main]]
+name = "Home"
+url = "https://forty2.co"
+weight = 1
+
+[[main]]
+name = "Posts"
+pageRef = "posts"
+weight = 2
+
+[[main]]
+name = "Archive"
+pageRef = "archives"
+weight = 3
+
+# -- Footer Menu --
+[[footer]]
+name = "RSS"
+url = "/index.xml"
+weight = 20
