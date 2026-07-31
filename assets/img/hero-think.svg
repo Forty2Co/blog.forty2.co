@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14142b"/>
+      <stop offset="1" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <linearGradient id="path" x1="340" y1="760" x2="1330" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6c63ff" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="insight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1330 180) rotate(90) scale(120)">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <!-- deep thinking: concentric arcs, low opacity -->
+  <g stroke="#6c63ff" fill="none">
+    <circle cx="280" cy="760" r="90"  stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="280" cy="760" r="160" stroke-opacity="0.22" stroke-width="1.5"/>
+    <circle cx="280" cy="760" r="240" stroke-opacity="0.14" stroke-width="1.5"/>
+    <circle cx="280" cy="760" r="330" stroke-opacity="0.08" stroke-width="1.5"/>
+    <circle cx="280" cy="760" r="430" stroke-opacity="0.05" stroke-width="1.5"/>
+  </g>
+
+  <!-- progress: ascending dotted path -->
+  <path d="M340 780 C 560 700, 760 620, 950 470 S 1250 240, 1330 180"
+        stroke="url(#path)" stroke-width="2.5" stroke-dasharray="1 14" stroke-linecap="round"/>
+
+  <!-- milestones on the path -->
+  <circle cx="340" cy="780" r="5" fill="#6c63ff" fill-opacity="0.5"/>
+  <circle cx="640" cy="660" r="6" fill="#6c63ff" fill-opacity="0.65"/>
+  <circle cx="950" cy="470" r="7" fill="#8b7bff" fill-opacity="0.8"/>
+
+  <!-- insight: glow + bright node -->
+  <circle cx="1330" cy="180" r="120" fill="url(#insight)"/>
+  <circle cx="1330" cy="180" r="9" fill="#c4b5fd"/>
+  <circle cx="1330" cy="180" r="20" stroke="#a78bfa" stroke-opacity="0.6" stroke-width="1.5" fill="none"/>
+  <circle cx="1330" cy="180" r="34" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="1.5" fill="none"/>
+</svg>
