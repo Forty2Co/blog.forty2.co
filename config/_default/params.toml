@@ -60,5 +60,12 @@ showThemeAttribution = false
 showAppearanceSwitcher = true
 showScrollToTop = true
 
+[umamiAnalytics]
+domain = "cloud.umami.is"
+websiteid = "14439c59-c015-435f-83f7-93e702184578"
+# dataDomains intentionally omitted: any *.forty2.co subdomain tracks
+# under this ID without config changes (localhost never loads analytics
+# anyway — theme only includes it in production builds)
+
 [firebase]
 # not used
