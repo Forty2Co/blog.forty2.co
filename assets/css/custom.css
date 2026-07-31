@@ -3,31 +3,37 @@
 
 /* --- Base --- */
 html {
-  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+	font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
 
 /* --- Code: Fira Code --- */
 code,
 pre,
 kbd {
-  font-family: 'Fira Code', ui-monospace, monospace;
+	font-family: "Fira Code", ui-monospace, monospace;
+}
+
+/* --- Header logo: theme default 5rem too big --- */
+.logo svg {
+  height: 2.5rem;
+  width: 2.5rem;
 }
 
 /* --- Hero title: Space Grotesk (modern brand face) --- */
 .hero-title {
-  font-family: 'Space Grotesk', 'Inter', ui-sans-serif, sans-serif;
-  letter-spacing: -0.02em;
+	font-family: "Space Grotesk", "Inter", ui-sans-serif, sans-serif;
+	letter-spacing: -0.02em;
 }
 
 /* --- Post titles: JetBrains Mono --- */
 #single_header h1,
 article h2 {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+	font-family: "JetBrains Mono", ui-monospace, monospace;
 }
 
 /* --- Metadata (dates, reading time): IBM Plex Mono --- */
 time,
 #single_header + div,
 article .text-sm {
-  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+	font-family: "IBM Plex Mono", ui-monospace, monospace;
 }

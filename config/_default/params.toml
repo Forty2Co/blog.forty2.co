@@ -9,6 +9,8 @@ enableCodeCopy = true
 mainSections = ["posts"]
 
 logo = "img/logo.svg"
+disableTextInHeader = true
+copyright = "© { year } forty2.co"
 
 [header]
 layout = "fixed"
