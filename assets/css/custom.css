@@ -1,13 +1,33 @@
-/* forty2.co blog — custom styles (loaded after all theme styles) */
+/* forty2.co blog — custom styles (loaded after all theme styles)
+   fonts loaded via layouts/partials/extend-head.html link tags */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
-
+/* --- Base --- */
 html {
   font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
 }
 
+/* --- Code: Fira Code --- */
 code,
 pre,
 kbd {
   font-family: 'Fira Code', ui-monospace, monospace;
+}
+
+/* --- Hero title: Space Grotesk (modern brand face) --- */
+.hero-title {
+  font-family: 'Space Grotesk', 'Inter', ui-sans-serif, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* --- Post titles: JetBrains Mono --- */
+#single_header h1,
+article h2 {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/* --- Metadata (dates, reading time): IBM Plex Mono --- */
+time,
+#single_header + div,
+article .text-sm {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
 }
