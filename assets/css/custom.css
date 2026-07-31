@@ -1,0 +1,13 @@
+/* forty2.co blog — custom styles (loaded after all theme styles) */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+
+html {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+code,
+pre,
+kbd {
+  font-family: 'Fira Code', ui-monospace, monospace;
+}

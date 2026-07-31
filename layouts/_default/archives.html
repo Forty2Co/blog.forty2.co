@@ -1,0 +1,18 @@
+{{ define "main" }}
+<header class="mb-10">
+  <h1 class="text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+</header>
+{{ range (.Site.RegularPages.GroupByDate "2006") }}
+<section class="mb-8">
+  <h2 class="text-2xl font-bold text-primary-600 dark:text-primary-400 mb-3">{{ .Key }}</h2>
+  <ul class="space-y-2">
+    {{ range .Pages }}
+    <li class="flex items-baseline gap-4">
+      <time class="text-sm text-neutral-500 dark:text-neutral-400 shrink-0 tabular-nums">{{ .Date.Format "Jan 02" }}</time>
+      <a class="text-lg hover:underline decoration-primary-500" href="{{ .RelPermalink }}">{{ .Title }}</a>
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ end }}

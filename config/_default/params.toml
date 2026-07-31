@@ -1,0 +1,55 @@
+# -- Theme Parameters --
+colorScheme = "forty2"
+defaultAppearance = "dark"
+autoSwitchAppearance = true
+
+enableSearch = true
+enableCodeCopy = true
+
+mainSections = ["posts"]
+
+logo = "img/logo.svg"
+
+[header]
+layout = "fixed"
+
+[homepage]
+layout = "hero"
+showRecent = true
+showRecentItems = 6
+showMoreLink = true
+showMoreLinkDest = "/posts/"
+cardView = true
+cardViewScreenWidth = false
+layoutBackgroundBlur = false
+
+[homepage.homepageImageParams]
+# no homepage image; hero shows title + subtitle
+
+[article]
+showDate = true
+showDateUpdated = false
+showAuthor = true
+showReadingTime = true
+showWordCount = false
+showTableOfContents = true
+showRelatedContent = true
+relatedContentLimit = 3
+
+[list]
+showSummary = true
+showCards = true
+groupByYear = true
+
+[sitemap]
+excludedKinds = ["taxonomy", "term"]
+
+[footer]
+showMenu = true
+showCopyright = true
+showThemeAttribution = false
+showAppearanceSwitcher = true
+showScrollToTop = true
+
+[firebase]
+# not used
