@@ -12,6 +12,9 @@ logo = "img/logo.svg"
 disableTextInHeader = true
 copyright = "© { year } forty2.co"
 
+description = "Thoughts on building, shipping, and the indie hacker journey — from the forty2.co lab."
+defaultSocialImage = "img/og-image.png"
+
 [header]
 layout = "fixed"
 
